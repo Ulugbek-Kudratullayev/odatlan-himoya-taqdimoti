@@ -1,0 +1,13 @@
+# Temp render/screenshot artifacts
+_*.png
+
+# Generated PDFs
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Vercel
+.vercel
